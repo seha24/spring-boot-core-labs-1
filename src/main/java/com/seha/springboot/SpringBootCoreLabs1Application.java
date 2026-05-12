@@ -11,4 +11,3 @@ public class SpringBootCoreLabs1Application {
 	}
 
 }
- 
