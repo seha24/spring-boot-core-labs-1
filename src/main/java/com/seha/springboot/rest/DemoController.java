@@ -12,12 +12,20 @@ public class DemoController {
 
     private Coach myCoach;
 
-
+/*
     //define a constructor for dependency injection
     @Autowired
     public DemoController(@Qualifier("footballCoach") Coach coach){
         this.myCoach = coach;
     }
+ */
+
+    //define a constructor for dependency injection
+    @Autowired
+    public DemoController(Coach coach){
+        this.myCoach = coach;
+    }
+
 
 
 /*
