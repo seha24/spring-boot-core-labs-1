@@ -11,13 +11,17 @@ import org.springframework.web.bind.annotation.RestController;
 public class DemoController {
 
     private Coach myCoach;
+    private Coach anotherCoach;
 
 
     //define a constructor for dependency injection
     @Autowired
-    public DemoController(@Qualifier("footballCoach") Coach coach){
+    public DemoController(@Qualifier("footballCoach") Coach coach1,
+                            @Qualifier("footballCoach") Coach coach2)
+    {
         System.out.println("constructing: " + getClass().getSimpleName());
-        this.myCoach = coach;
+        this.myCoach = coach1;
+        this.anotherCoach = coach2;
     }
 
 /*
@@ -40,6 +44,11 @@ public class DemoController {
     @GetMapping("/dailyworkout")
     public String getDailyWorkout(){
         return myCoach.getDailyWorkout();
+    }
+
+    @GetMapping("/checkbeans")
+     public String check() {
+        return "comparing beans: myCoach == anotherCoach: " + (myCoach == anotherCoach);
     }
 
 }
