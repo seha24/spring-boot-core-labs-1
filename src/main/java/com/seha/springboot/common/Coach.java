@@ -1,4 +1,4 @@
-package com.seha.springboot;
+package com.seha.springboot.common;
 
 public interface Coach {
 
