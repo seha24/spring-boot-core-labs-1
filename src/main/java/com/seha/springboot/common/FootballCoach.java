@@ -16,7 +16,7 @@ public class FootballCoach implements Coach {
         System.out.println("constructing: " + getClass().getSimpleName());
     }
 
-
+/*
     //init method
     @PostConstruct
     public void initMethod(){
@@ -28,7 +28,7 @@ public class FootballCoach implements Coach {
     public void destroyMethod(){
         System.out.printf("some logic before object %s destruction...\n",getClass().getSimpleName());
     }
-
+*/
 
     @Override
     public String getDailyWorkout() {

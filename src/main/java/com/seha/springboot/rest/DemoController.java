@@ -17,7 +17,7 @@ public class DemoController {
 
     //define a constructor for dependency injection
     @Autowired
-    public DemoController(@Qualifier("footballCoach") Coach coach1)
+    public DemoController(@Qualifier("idVolley1234") Coach coach1)
     {
         System.out.println("constructing: " + getClass().getSimpleName());
         this.myCoach = coach1;
@@ -28,6 +28,8 @@ public class DemoController {
         return myCoach.getDailyWorkout();
     }
 
+
+/*
     //init method
     @PostConstruct
     public void initMethod(){
@@ -39,7 +41,7 @@ public class DemoController {
     public void destroyMethod(){
         System.out.printf("some logic before object %s destruction...\n",getClass().getSimpleName());
     }
-
+*/
 
 /*
     //define a constructor for dependency injection
